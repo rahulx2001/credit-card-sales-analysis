@@ -1,0 +1,263 @@
+1
+00:00:00,000 --> 00:00:05,224
+The supplied Tableau dashboard reports two hundred forty seven point six million in spend,
+
+2
+00:00:05,224 --> 00:00:09,719
+with ninety two percent of its displayed channel share attributed to Web.
+
+3
+00:00:09,719 --> 00:00:17,129
+This presentation examines where that spending is concentrated, how monthly totals change, and what the forecast can support.
+
+4
+00:00:17,129 --> 00:00:20,409
+The source is the published Market Insights dashboard.
+
+5
+00:00:20,409 --> 00:00:25,572
+Its historical spending view covers September twenty nineteen through February twenty twenty.
+
+6
+00:00:25,572 --> 00:00:30,295
+First, the headline cards show five hundred cards, a volume of ten thousand,
+
+7
+00:00:30,295 --> 00:00:33,668
+and spend of two hundred forty seven point six million.
+
+8
+00:00:33,668 --> 00:00:39,495
+The customer panel separately reports four hundred eighty active customers and two dormant customers.
+
+9
+00:00:39,495 --> 00:00:45,629
+Those are different populations, so I do not treat five hundred cards as five hundred customers.
+
+10
+00:00:45,629 --> 00:00:51,762
+The dashboard does not identify a currency beside these figures, so I retain its displayed units.
+
+11
+00:00:51,762 --> 00:00:55,258
+Spending also should not be interpreted as bank profit.
+
+12
+00:00:55,258 --> 00:01:01,892
+The Transaction Spread panel reports Web at ninety two percent and two hundred twenty eight point one million.
+
+13
+00:01:01,892 --> 00:01:07,174
+The i O S User category contributes five percent, or twelve point seven million.
+
+14
+00:01:07,174 --> 00:01:11,104
+Android User contributes three percent, or six point eight million.
+
+15
+00:01:11,104 --> 00:01:16,448
+The legend elsewhere separates Web only, Web plus i O S, and Web plus Android.
+
+16
+00:01:16,448 --> 00:01:19,580
+These category definitions matter when comparing panels.
+
+17
+00:01:19,580 --> 00:01:27,380
+The practical finding is concentration: the Web related customer journey deserves close attention in any service improvement test.
+
+18
+00:01:27,380 --> 00:01:32,578
+Now the Monthly Spend panel shows November twenty nineteen at forty two point seven million,
+
+19
+00:01:32,578 --> 00:01:34,610
+the highest displayed monthly total.
+
+20
+00:01:34,610 --> 00:01:38,553
+February twenty twenty is thirty nine point two million, the lowest.
+
+21
+00:01:38,553 --> 00:01:43,691
+Using those rounded labels, February is approximately eight point two percent below November.
+
+22
+00:01:43,691 --> 00:01:46,320
+That is a comparison of monthly totals.
+
+23
+00:01:46,320 --> 00:01:51,577
+November and February have different numbers of days, so daily spending should be checked
+
+24
+00:01:51,577 --> 00:01:53,668
+before drawing a demand conclusion.
+
+25
+00:01:53,668 --> 00:01:59,344
+I use this monthly panel rather than reading an upward area shape as proof of monthly growth.
+
+26
+00:01:59,344 --> 00:02:02,417
+The first stacked bar panel compares card families.
+
+27
+00:02:02,417 --> 00:02:07,058
+Premium has the largest total spending bar, followed by Gold, then Platinum.
+
+28
+00:02:07,058 --> 00:02:13,643
+The second panel groups customers differently: Diamond has the largest total, followed by Gold, then Platinum.
+
+29
+00:02:13,643 --> 00:02:17,217
+Web only forms the largest colored portion in each group.
+
+30
+00:02:17,217 --> 00:02:19,412
+These are total spending comparisons.
+
+31
+00:02:19,412 --> 00:02:25,182
+A larger total does not establish higher spending per customer, because group sizes may differ.
+
+32
+00:02:25,182 --> 00:02:30,701
+I would add customer counts and spending per customer before choosing a targeted offer.
+
+33
+00:02:30,701 --> 00:02:33,765
+The active customer table adds a second perspective.
+
+34
+00:02:33,765 --> 00:02:37,713
+In February, it shows two hundred ninety nine Web only customers,
+
+35
+00:02:37,713 --> 00:02:42,486
+eighty five Web plus i O S customers, and fourteen Android User customers.
+
+36
+00:02:42,486 --> 00:02:48,378
+The Web plus i O S group moves from eighty three in September to eighty five in February.
+
+37
+00:02:48,378 --> 00:02:50,912
+These are active counts by group and month.
+
+38
+00:02:50,912 --> 00:02:57,099
+A retention rate would additionally require a clearly defined starting cohort and customer level follow up.
+
+39
+00:02:57,099 --> 00:03:00,399
+The matrix alone does not establish why activity changed.
+
+40
+00:03:00,399 --> 00:03:03,198
+The weekly trend panel also includes a forecast.
+
+41
+00:03:03,198 --> 00:03:07,573
+At the right edge, the Web only forecast is labeled about five point three
+
+42
+00:03:07,573 --> 00:03:10,548
+million for the week of March first, twenty twenty.
+
+43
+00:03:10,548 --> 00:03:13,872
+The colored ranges show uncertainty around the predictions.
+
+44
+00:03:13,872 --> 00:03:20,113
+This is a historical forecast displayed in the workbook, rather than a forecast for the current date.
+
+45
+00:03:20,113 --> 00:03:23,146
+It predicts spending, not an approved credit limit.
+
+46
+00:03:23,146 --> 00:03:26,879
+Before using it for planning, I would check the model settings,
+
+47
+00:03:26,879 --> 00:03:30,204
+interval level, and performance against later observed values.
+
+48
+00:03:30,204 --> 00:03:34,111
+Here is a short navigation demonstration using the actual Tableau view.
+
+49
+00:03:34,111 --> 00:03:39,228
+I move to a monthly bar and select it to narrow the linked charts to that period.
+
+50
+00:03:39,228 --> 00:03:44,236
+The selection changes the chart context, which helps compare the spending mix within a month.
+
+51
+00:03:44,236 --> 00:03:48,473
+The headline cards can remain at the overall level, so I check the scope
+
+52
+00:03:48,473 --> 00:03:50,564
+of each view before comparing numbers.
+
+53
+00:03:50,564 --> 00:03:54,361
+I then reset the workbook to return to the full historical view.
+
+54
+00:03:54,361 --> 00:04:01,894
+My first recommendation is to prioritize Web journey reliability, given the reported ninety two percent channel share.
+
+55
+00:04:01,894 --> 00:04:04,726
+Track checkout failures and completed spending.
+
+56
+00:04:04,726 --> 00:04:11,809
+Second, test app onboarding with a comparison group, and measure incremental activity rather than downloads alone.
+
+57
+00:04:11,809 --> 00:04:19,084
+Third, investigate the lower February total by day, channel, and card family before attributing it to seasonality.
+
+58
+00:04:19,084 --> 00:04:24,235
+For each test, define the audience, success measure, and review period in advance.
+
+59
+00:04:24,235 --> 00:04:28,549
+The forecast should support scenario planning alongside observed results.
+
+60
+00:04:28,549 --> 00:04:35,802
+Finally, the supplied public view restricts data export, so this analysis uses its visible labels and native interactions.
+
+61
+00:04:35,802 --> 00:04:38,875
+I have not audited the original source cleaning.
+
+62
+00:04:38,875 --> 00:04:45,207
+The view also does not show credit limits, outstanding balances, payment due dates, or repayment history.
+
+63
+00:04:45,207 --> 00:04:50,862
+Those fields are needed for the credit utilization and payment risk parts of the wider brief.
+
+64
+00:04:50,862 --> 00:04:56,517
+The main findings here are Web concentration, a lower February spending total than November,
+
+65
+00:04:56,517 --> 00:05:00,021
+and a historical forecast that needs uncertainty context.
+
+66
+00:05:00,021 --> 00:05:00,636
+Thank you.

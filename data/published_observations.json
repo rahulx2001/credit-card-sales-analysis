@@ -1,0 +1,40 @@
+{
+  "basis": "Manually checked against the visible, original Tableau dashboard. Values are rounded display labels, not a raw-data export.",
+  "source_url": "https://public.tableau.com/app/profile/neha.savant/viz/BC_Dashboard/MarketingDashboard",
+  "total_spend_millions": 247.6,
+  "cards": 500,
+  "volume": 10000,
+  "active_customers": 480,
+  "dormant_customers": 2,
+  "channel_spend_millions": {
+    "Web": 228.1,
+    "iOS User": 12.7,
+    "Android User": 6.8
+  },
+  "channel_share_percent": {
+    "Web": 92,
+    "iOS User": 5,
+    "Android User": 3
+  },
+  "monthly_spend_millions": {
+    "2019-09": 41.9,
+    "2019-10": 42.3,
+    "2019-11": 42.7,
+    "2019-12": 40.2,
+    "2020-01": 41.2,
+    "2020-02": 39.2
+  },
+  "approximate_february_vs_november_change": -0.08196721311475408,
+  "february_active_counts": {
+    "Only Web": 299,
+    "Web + iOS": 85,
+    "Web + Android": 44,
+    "iOS User": 25,
+    "Android User": 14
+  },
+  "web_only_forecast_millions": 5.3,
+  "forecast_week": "2020-03-01",
+  "currency": "not identified in the visible dashboard",
+  "raw_data_export": "permission denied; respected",
+  "credit_limits_and_payment_history": "not shown in the supplied view"
+}
